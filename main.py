@@ -1,5 +1,5 @@
 '''main'''
 def main():
-    print("hello!")
+    print("hello! ton 555")
 
 main()
